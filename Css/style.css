@@ -1,0 +1,135 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+
+/* start header home */
+.header-home{
+    height: 600px;
+    background-image: url(../img/download.jpg);
+    background-size: cover;
+    background-position: center;
+    margin-bottom: 100px;
+}
+
+.header-home h2{
+    font-size: 38px;
+    font-family: monospace;
+    background-color: #6eab94;
+    color: #ffF;
+    margin-top: 100px;
+    padding: 30px;
+    width: 90%;
+    line-height: 1.5;
+    letter-spacing: 2px;
+    border-radius: 19px;
+    padding-left: 50px;
+    justify-content: center;
+}
+
+@media (max-width:767px){
+    .header-home h2{
+        font-size: 35px;
+    }
+}
+
+/* end header home */
+
+
+
+/* start main-home */
+
+.main-home h3{
+    font-size: 30px;
+    font-weight: bold;
+    
+}
+
+.main-home hr{
+    height: 3px;
+    background-color: rgb(255 172 39);
+    width: 151px;
+    margin: auto;
+    border-radius: 2px;
+}
+
+@media (max-width:767px){
+    .main-home{
+        text-align: center;
+}
+    .main-home .imag{
+        margin-bottom: 20px;
+}
+}
+
+
+
+/* end main-home */
+
+
+
+
+
+/* start touch home */
+
+.touch-home{
+    height: 750px;
+    background-image: url(../img/Path\ 62.png) , url(../img/i-love-my-job-so-much_329181-2178.png);
+    background-size: cover;
+}
+.touch-home div{
+    border-radius: 20px;
+}
+
+@media (max-width:991px){
+    .touch-home{
+        height: fit-content;
+        padding-bottom: 100px;
+        padding-top: 50px;
+    }
+}
+
+/* end touch home */
+
+/* start about-home */
+
+@media (max-width:767px){
+    .about-home{
+        text-align: center;
+        width: 80%;
+    }
+}
+
+/* end about-home */
+
+
+/* start footer home */
+.footer-home{
+    border-radius: 172px 172px 0 0;
+    background-color: #0f7b65;
+    padding: 80px 0;
+    margin-top: 50px;
+}
+.footer-home h5{
+
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.footer-home h6{
+    color: #e18c7d;
+    font-size: 23px;
+    margin-bottom: 31px;
+}
+
+.footer-home a{
+    color: #fff;
+    display: block;
+    margin-top: 15px;
+}
+
+
+
+/* end footer home */
